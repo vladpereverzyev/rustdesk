@@ -1,8 +1,9 @@
 # Locked, hash-checked dependencies of res/job.py for the release-signing steps.
 # Install with: pip3 install --only-binary=:all: --require-hashes -r .github/requirements/sign-files.txt
 # argparse is part of the standard library and must not be installed from PyPI.
-requests==2.32.5 \
-    --hash=sha256:2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6
+requests==2.33.0 \
+    --hash=sha256:3324635456fa185245e24865e810cecec7b4caf933d7eb133dcde67d48cee69b \
+    --hash=sha256:c7ebc5e8b0f21837386ad0e1c8fe8b829fa5f544d8df3b2253bff14ef29d7652
 urllib3==2.6.3 \
     --hash=sha256:bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4
 idna==3.20 \
