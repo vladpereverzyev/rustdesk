@@ -61,6 +61,7 @@ flutter/web/
 /third_party/libdrmtap/
 # Local git worktrees
 .worktrees/
+flutter/*.sh
 
 # Logo sources of the Vladyslav Pereverzyev remote desktop
 !res/vladpereverzyev/*.png
