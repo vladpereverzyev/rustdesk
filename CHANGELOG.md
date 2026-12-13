@@ -5,6 +5,11 @@ version are on the [releases page](https://github.com/vladpereverzyev/rustdesk/r
 changes to the remote desktop itself are in the
 [RustDesk releases](https://github.com/rustdesk/rustdesk/releases).
 
+## 1.1.2 (2026-12-13)
+
+- Brought in the 120 changes RustDesk made up to 13 December 2026. On Windows they fix the portable service connection and the privacy mode display, the clipboard in file-only mode and the icons at every size in the shell. The remote window keeps its size between sessions.
+- Newer openssl (0.10.78) and rustls (0.23.46) libraries, which fix several known security problems of the older versions.
+
 ## 1.0.9 (2026-11-25)
 
 - A red frame appears around the screen while someone is connected to this computer, so you can tell at a glance that a remote session is open, even when the connection window is hidden behind other windows. It stays on top of everything, the mouse passes through it, and it disappears when the last session closes.
